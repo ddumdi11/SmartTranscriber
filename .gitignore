@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+
+# API keys and secrets
+my_api_key.txt
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.claude/
+.kilo/
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
